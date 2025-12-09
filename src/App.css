@@ -1,0 +1,221 @@
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background-image: url("./home1.jpg");
+  background-repeat: no-repeat;
+  background-size: cover;
+  color: #333;
+}
+
+/* Navbar */
+.navbar {
+  background: #222;
+  color: #fff;
+  padding: 15px;
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+}
+
+.navbar a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.navbar a:hover {
+  color: #f39c12;
+}
+
+/* Page layout */
+.page {
+  text-align: center;
+  padding: 50px;
+}
+
+.page h2 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+}
+
+/* Home */
+.home {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.profile-pic {
+  width: 30vh;
+  height: 30vh;
+  border-radius: 50%;
+  margin-bottom: 20px;
+  object-fit: cover;
+  border: 3px solid black;
+  box-shadow: 0 0 15px 4px rgba(8, 8, 8, 0.9);
+}
+
+/* Skills */
+.skills-list {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.skills-list li {
+  background: #222;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 8px;
+}
+
+/* Projects */
+.projects {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.projects a {
+  background: #222;
+  color: white;
+  padding: 10px;
+  border-radius: 5px;
+  text-decoration: none;
+  width: 200px;
+  margin: auto;
+}
+
+.projects a:hover {
+  background: #f39c12;
+}
+
+/* Footer */
+.footer {
+  background: #222;
+  color: white;
+  padding: 15px;
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  position: fixed;
+  bottom: 0%;
+  width: 100%;
+}
+.contact-page {
+  padding: 40px;
+  max-width: 900px;
+  margin: auto;
+  font-family: Arial, sans-serif;
+  color: #333;
+}
+
+.contact-page h2 {
+  text-align: center;
+  font-size: 28px;
+  margin-bottom: 10px;
+}
+
+.contact-intro {
+  text-align: center;
+  margin-bottom: 30px;
+  font-size: 16px;
+}
+
+.contact-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+  justify-content: center;
+}
+
+.contact-form {
+  flex: 1;
+  min-width: 280px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.contact-form label {
+  display: flex;
+  flex-direction: column;
+  font-size: 14px;
+}
+
+.contact-form input,
+.contact-form textarea {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  margin-top: 5px;
+  font-size: 14px;
+}
+
+.contact-form textarea {
+  resize: vertical;
+  min-height: 100px;
+}
+
+.contact-form button {
+  padding: 12px;
+  background: #333;
+  color: white;
+  font-size: 15px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.contact-form button:hover {
+  background: #555;
+}
+
+.contact-info {
+  flex: 1;
+  min-width: 250px;
+}
+
+.contact-info h3 {
+  margin-bottom: 10px;
+}
+
+.contact-info p {
+  margin: 5px 0;
+  font-size: 15px;
+}
+/* Light Mode */
+body.light {
+  background-color: #ffffff;
+  color: #121212;
+  transition: background 0.3s, color 0.3s;
+}
+
+/* Dark Mode */
+body.dark {
+  background-color: #121212;
+  color: #ffffff;
+  transition: background 0.3s, color 0.3s;
+}
+
+/* Toggle Button */
+.theme-toggle {
+  padding: 8px 16px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-left: 20px;
+  background: #007bff;
+  color: white;
+  font-size: 14px;
+}
+
+body.dark .theme-toggle {
+  background: #f5c518;
+  color: black;
+}
+
+
